@@ -19,7 +19,7 @@ jobs:
         with:
           go-version-file: 'go.mod'
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10.0.0
   conventional_commits:
     name: Conventional Commits
     runs-on: ubuntu-24.04
